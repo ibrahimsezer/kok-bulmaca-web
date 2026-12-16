@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <defs>
+    <radialGradient id="burst" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#FFFDE7" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#FDE047" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bodyO" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B45309"/>
+      <stop offset="100%" stop-color="#451A03"/>
+    </linearGradient>
+    <linearGradient id="goldO" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+  </defs>
+  <circle cx="40" cy="36" r="38" fill="url(#burst)"/>
+  <polygon points="40,38 14,4 30,4" fill="#FEF08A" opacity="0.45"/>
+  <polygon points="40,38 50,4 66,4" fill="#FEF08A" opacity="0.45"/>
+  <path d="M12,28 C12,14 21,9 40,9 C59,9 68,14 68,28 L64,34 L16,34 Z" fill="#78350F" stroke="#451A03" stroke-width="2.4"/>
+  <rect x="20" y="10" width="7" height="22" rx="2" fill="url(#goldO)" stroke="#78350F" stroke-width="1.4"/>
+  <rect x="53" y="10" width="7" height="22" rx="2" fill="url(#goldO)" stroke="#78350F" stroke-width="1.4"/>
+  <!-- Overflowing gold coins & cyan diamond -->
+  <circle cx="24" cy="37" r="7" fill="#FACC15" stroke="#B45309" stroke-width="1.6"/>
+  <circle cx="34" cy="34" r="7.5" fill="#FDE047" stroke="#B45309" stroke-width="1.6"/>
+  <circle cx="55" cy="37" r="7" fill="#FACC15" stroke="#B45309" stroke-width="1.6"/>
+  <circle cx="47" cy="35" r="7.5" fill="#FDE047" stroke="#B45309" stroke-width="1.6"/>
+  <polygon points="40,22 48,30 40,42 32,30" fill="#22D3EE" stroke="#0E7490" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="40,24 44,30 40,34 36,30" fill="#E0F7FA" opacity="0.8"/>
+  <!-- Chest lower base -->
+  <rect x="12" y="40" width="56" height="28" rx="6" fill="url(#bodyO)" stroke="#451A03" stroke-width="2.5"/>
+  <rect x="10" y="38" width="60" height="6" rx="3" fill="url(#goldO)" stroke="#78350F" stroke-width="1.8"/>
+  <rect x="21" y="38" width="7" height="30" rx="2" fill="url(#goldO)" stroke="#78350F" stroke-width="1.5"/>
+  <rect x="52" y="38" width="7" height="30" rx="2" fill="url(#goldO)" stroke="#78350F" stroke-width="1.5"/>
+  <rect x="34" y="39" width="12" height="12" rx="3" fill="url(#goldO)" stroke="#78350F" stroke-width="1.8"/>
+  <polygon points="15,15 17,20 22,22 17,24 15,29 13,24 8,22 13,20" fill="#FFFFFF"/>
+  <polygon points="66,18 67.5,22 71.5,23.5 67.5,25 66,29 64.5,25 60.5,23.5 64.5,22" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="crate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#92400E"/>
+      <stop offset="100%" stop-color="#78350F"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#bg)" stroke="#FEF3C7" stroke-width="2.5"/>
+  <!-- Wooden storage box -->
+  <rect x="14" y="30" width="36" height="22" rx="5" fill="url(#crate)" stroke="#FEF3C7" stroke-width="1.8"/>
+  <rect x="12" y="26" width="40" height="7" rx="3" fill="#B45309" stroke="#FEF3C7" stroke-width="1.5"/>
+  <rect x="26" y="37" width="12" height="5" rx="2.5" fill="#FDE68A"/>
+  <!-- Downward pack-into-storage arrow -->
+  <path d="M32 11 L32 23 M25 18 L32 25 L39 18" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

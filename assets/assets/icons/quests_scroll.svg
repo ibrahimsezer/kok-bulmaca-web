@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="qsPaper" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="qsRoll" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="qsCheck" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <!-- Parchment body -->
+  <rect x="13" y="11" width="38" height="42" rx="4" fill="url(#qsPaper)" stroke="#B45309" stroke-width="2"/>
+  <!-- Top & bottom scroll rollers -->
+  <rect x="9" y="7" width="46" height="9" rx="4.5" fill="url(#qsRoll)" stroke="#92400E" stroke-width="1.8"/>
+  <rect x="9" y="48" width="46" height="9" rx="4.5" fill="url(#qsRoll)" stroke="#92400E" stroke-width="1.8"/>
+  <!-- Checklist lines -->
+  <circle cx="22" cy="24" r="3.4" fill="url(#qsCheck)"/>
+  <path d="M20.5 24 L21.6 25.2 L23.8 22.8" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="29" y="22.2" width="16" height="3.5" rx="1.8" fill="#B45309" opacity="0.55"/>
+
+  <circle cx="22" cy="34" r="3.4" fill="url(#qsCheck)"/>
+  <path d="M20.5 34 L21.6 35.2 L23.8 32.8" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="29" y="32.2" width="13" height="3.5" rx="1.8" fill="#B45309" opacity="0.55"/>
+
+  <!-- Gold wax seal badge -->
+  <circle cx="46" cy="43" r="8.5" fill="url(#qsCheck)" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M42.5 43 L45 45.5 L49.8 40.5" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

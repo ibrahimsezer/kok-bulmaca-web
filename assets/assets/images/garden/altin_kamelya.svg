@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <ellipse cx="48" cy="83" rx="35" ry="8" fill="#78350F" opacity="0.25"/>
+  <!-- Marble base -->
+  <rect x="16" y="73" width="64" height="8" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="22" y="68" width="52" height="6" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <!-- Pillars -->
+  <rect x="24" y="38" width="6" height="31" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="45" y="38" width="6" height="31" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="66" y="38" width="6" height="31" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <!-- Hanging vines -->
+  <path d="M28 42 Q37 50 46 42 Q56 50 67 42" stroke="#22C55E" stroke-width="3" fill="none"/>
+  <!-- Golden dome roof -->
+  <path d="M14 40 Q48 12 82 40 Z" fill="#F59E0B" stroke="#B45309" stroke-width="2"/>
+  <path d="M24 38 Q48 18 72 38 Z" fill="#FCD34D"/>
+  <rect x="16" y="37" width="64" height="5" rx="2.5" fill="#D97706"/>
+  <!-- Finial spire -->
+  <line x1="48" y1="10" x2="48" y2="22" stroke="#D97706" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="48" cy="11" r="4" fill="#FDE047" stroke="#B45309" stroke-width="1.5"/>
+</svg>

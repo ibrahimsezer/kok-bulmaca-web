@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="mhA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="mhB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="mhC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="mhD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="21" height="21" rx="6" fill="url(#mhA)" stroke="#92400E" stroke-width="1.6"/>
+  <rect x="35" y="8" width="21" height="21" rx="6" fill="url(#mhB)" stroke="#0C4A6E" stroke-width="1.6"/>
+  <rect x="8" y="35" width="21" height="21" rx="6" fill="url(#mhC)" stroke="#065F46" stroke-width="1.6"/>
+  <rect x="35" y="35" width="21" height="21" rx="6" fill="url(#mhD)" stroke="#4C1D95" stroke-width="1.6"/>
+  <!-- Inner sparkles -->
+  <circle cx="18.5" cy="18.5" r="3.6" fill="#FFFBEB"/>
+  <circle cx="45.5" cy="18.5" r="3.6" fill="#E0F2FE"/>
+  <circle cx="18.5" cy="45.5" r="3.6" fill="#ECFDF5"/>
+  <circle cx="45.5" cy="45.5" r="3.6" fill="#F3E8FF"/>
+</svg>

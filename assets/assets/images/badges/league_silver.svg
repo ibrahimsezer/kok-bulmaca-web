@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="svRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="svFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#64748B"/>
+      <stop offset="55%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="svWing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+  <!-- Twin side wings -->
+  <path d="M9 17 L2 13 L5 23 L2 28 L10 31 Z" fill="url(#svRim)"/>
+  <path d="M55 17 L62 13 L59 23 L62 28 L54 31 Z" fill="url(#svRim)"/>
+  <path d="M32 4 L55 12 V31 C55 46 44 55 32 60 C20 55 9 46 9 31 V12 Z" fill="url(#svRim)"/>
+  <path d="M32 9 L50 15.5 V31 C50 43 41 50.5 32 54.5 C23 50.5 14 43 14 31 V15.5 Z" fill="url(#svFill)"/>
+  <path d="M32 9 L50 15.5 V26 C40 23 24 23 14 26 V15.5 Z" fill="#FFFFFF" opacity="0.18"/>
+  <!-- Double Chevron + Gem -->
+  <path d="M21 31 L32 22 L43 31 L39.5 35 L32 29 L24.5 35 Z" fill="url(#svWing)"/>
+  <path d="M22 40 L32 32 L42 40 L38.5 44 L32 38.8 L25.5 44 Z" fill="url(#svWing)"/>
+  <polygon points="32,14 35.5,19 32,24 28.5,19" fill="#E0F2FE" stroke="#0284C7" stroke-width="1"/>
+</svg>

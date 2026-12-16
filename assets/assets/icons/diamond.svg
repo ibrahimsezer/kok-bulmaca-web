@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="gTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0F7FA"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="gLeft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="gCenter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="gRight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0891B2"/>
+      <stop offset="100%" stop-color="#164E63"/>
+    </linearGradient>
+  </defs>
+  <polygon points="16,10 48,10 60,24 32,58 4,24" fill="#083344" stroke="#083344" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="16,10 48,10 42,24 22,24" fill="url(#gTop)"/>
+  <polygon points="16,10 22,24 4,24" fill="#67E8F9"/>
+  <polygon points="48,10 60,24 42,24" fill="#06B6D4"/>
+  <polygon points="4,24 22,24 32,58" fill="url(#gLeft)"/>
+  <polygon points="22,24 42,24 32,58" fill="url(#gCenter)"/>
+  <polygon points="42,24 60,24 32,58" fill="url(#gRight)"/>
+  <polygon points="22,12 36,12 32,22 25,22" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="18" cy="18" r="2.2" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="shWall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="shRed" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="shGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="shGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <!-- Store body -->
+  <rect x="11" y="25" width="42" height="31" rx="6" fill="url(#shWall)" stroke="#B45309" stroke-width="2.2"/>
+  <!-- Door -->
+  <rect x="17" y="34" width="13" height="22" rx="3" fill="#78350F"/>
+  <circle cx="27" cy="46" r="1.6" fill="#FDE047"/>
+  <!-- Display window -->
+  <rect x="34" y="34" width="14" height="14" rx="3" fill="url(#shGlass)" stroke="#0369A1" stroke-width="1.6"/>
+  <path d="M36 44 L44 36" stroke="#FFFFFF" stroke-width="2" opacity="0.65" stroke-linecap="round"/>
+  <!-- Striped Awning -->
+  <path d="M7 22 L12 10 H52 L57 22 Z" fill="url(#shRed)" stroke="#9F1239" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="18,10 26,10 24,22 15,22" fill="#FFFBEB"/>
+  <polygon points="38,10 46,10 49,22 40,22" fill="#FFFBEB"/>
+  <!-- Scallops -->
+  <circle cx="12" cy="24" r="5" fill="#E11D48"/>
+  <circle cx="22" cy="24" r="5" fill="#FEF3C7"/>
+  <circle cx="32" cy="24" r="5" fill="#E11D48"/>
+  <circle cx="42" cy="24" r="5" fill="#FEF3C7"/>
+  <circle cx="52" cy="24" r="5" fill="#E11D48"/>
+  <!-- Golden emblem badge on roof -->
+  <circle cx="32" cy="14" r="5.5" fill="url(#shGold)" stroke="#78350F" stroke-width="1.4"/>
+  <circle cx="32" cy="14" r="2.2" fill="#FFFBEB"/>
+</svg>

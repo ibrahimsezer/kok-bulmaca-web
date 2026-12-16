@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="lwRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer golden wheel bezel -->
+  <circle cx="32" cy="34" r="25" fill="url(#lwRim)" stroke="#78350F" stroke-width="2"/>
+  <!-- 8 colorful slices -->
+  <path d="M32 34 L32 13 A21 21 0 0 1 46.8 19.2 Z" fill="#EF4444"/>
+  <path d="M32 34 L46.8 19.2 A21 21 0 0 1 53 34 Z" fill="#F59E0B"/>
+  <path d="M32 34 L53 34 A21 21 0 0 1 46.8 48.8 Z" fill="#10B981"/>
+  <path d="M32 34 L46.8 48.8 A21 21 0 0 1 32 55 Z" fill="#0EA5E9"/>
+  <path d="M32 34 L32 55 A21 21 0 0 1 17.2 48.8 Z" fill="#8B5CF6"/>
+  <path d="M32 34 L17.2 48.8 A21 21 0 0 1 11 34 Z" fill="#EC4899"/>
+  <path d="M32 34 L11 34 A21 21 0 0 1 17.2 19.2 Z" fill="#FACC15"/>
+  <path d="M32 34 L17.2 19.2 A21 21 0 0 1 32 13 Z" fill="#14B8A6"/>
+  <!-- Glossy sheen -->
+  <circle cx="32" cy="34" r="21" fill="none" stroke="#FFFFFF" stroke-width="1.4" opacity="0.7"/>
+  <!-- Center hub -->
+  <circle cx="32" cy="34" r="7.5" fill="#1E293B" stroke="#FEF08A" stroke-width="2.2"/>
+  <circle cx="32" cy="34" r="2.8" fill="#FDE047"/>
+  <!-- Top golden pointer -->
+  <polygon points="32,16 26,5 38,5" fill="#1E293B" stroke="#FEF08A" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

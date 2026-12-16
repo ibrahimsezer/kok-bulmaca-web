@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bkCov" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0C4A6E"/>
+    </linearGradient>
+    <linearGradient id="bkGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="55%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+  </defs>
+  <!-- Book spine & back -->
+  <rect x="12" y="7" width="40" height="50" rx="7" fill="#075985"/>
+  <!-- Pages edge -->
+  <path d="M16 49 H49 C51 49 52 50 52 52 C52 54 51 55 49 55 H16 C14 55 13 54 13 52 C13 50 14 49 16 49 Z" fill="#FFFBEB"/>
+  <!-- Front cover -->
+  <rect x="12" y="7" width="38" height="43" rx="6" fill="url(#bkCov)" stroke="#0C4A6E" stroke-width="2"/>
+  <!-- Spine crease -->
+  <line x1="19" y1="9" x2="19" y2="48" stroke="#082F49" stroke-width="2.2" opacity="0.45"/>
+  <line x1="21" y1="9" x2="21" y2="48" stroke="#BAE6FD" stroke-width="1.2" opacity="0.55"/>
+  <!-- Gold bookmark ribbon -->
+  <polygon points="40,48 46,48 46,61 43,57 40,61" fill="#EF4444" stroke="#991B1B" stroke-width="1"/>
+  <!-- Gold emblem frame on cover -->
+  <rect x="24" y="15" width="21" height="21" rx="5" fill="url(#bkGold)" stroke="#78350F" stroke-width="1.4"/>
+  <!-- Stylized letter A -->
+  <path d="M34.5 19 L29 32 H32.2 L33.2 29.2 H36.8 L37.8 32 H41 L35.5 19 Z M33.9 26.8 L35 23.4 L36.1 26.8 Z" fill="#1E293B"/>
+  <!-- Decorative lines -->
+  <rect x="25" y="40" width="19" height="2.8" rx="1.4" fill="#E0F2FE" opacity="0.8"/>
+</svg>

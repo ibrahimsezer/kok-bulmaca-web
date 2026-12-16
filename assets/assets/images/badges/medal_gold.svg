@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="mdRib" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="mdGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="mdInner" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <!-- Top Ribbon -->
+  <polygon points="18,4 28,4 32,24 22,24" fill="url(#mdRib)"/>
+  <polygon points="46,4 36,4 32,24 42,24" fill="#EF4444"/>
+  <!-- Scalloped Medal Rim -->
+  <circle cx="32" cy="40" r="20" fill="url(#mdGold)" stroke="#92400E" stroke-width="1.5"/>
+  <circle cx="32" cy="40" r="15.5" fill="url(#mdInner)"/>
+  <path d="M20 33 A15 15 0 0 1 44 33" fill="none" stroke="#FFFFFF" stroke-width="2.2" opacity="0.55" stroke-linecap="round"/>
+  <!-- Star -->
+  <path d="M32 28 L35.2 35 L43 36 L37.2 41.2 L38.8 49 L32 45.2 L25.2 49 L26.8 41.2 L21 36 L28.8 35 Z" fill="#FFFBEB" stroke="#B45309" stroke-width="1" stroke-linejoin="round"/>
+</svg>
