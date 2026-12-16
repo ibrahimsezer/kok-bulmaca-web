@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="store_assets/play_store/icon_512x512.png" alt="Kök Bulmaca Logo" width="110" />
+<img src="showcase/icon_512x512.png" alt="Kök Bulmaca Logo" width="110" />
 
 # Kök Bulmaca - Çengel Bulmaca
 
