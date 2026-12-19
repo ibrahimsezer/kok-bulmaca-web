@@ -27,22 +27,22 @@
 <table>
   <tr>
     <td align="center" width="25%">
-      <img src="store_assets/play_store/kok_bulmaca_1.png" alt="Sonsuz Kelime Ağacı" width="100%" /><br />
+      <img src="showcase/kok_bulmaca_1.png" alt="Sonsuz Kelime Ağacı" width="100%" /><br />
       <b>Sonsuz Kelime Ağacı</b><br />
       <sub>Kesişen dallar, kilitli hazineler ve 60 FPS akıcı tahta</sub>
     </td>
     <td align="center" width="25%">
-      <img src="store_assets/play_store/kok_bulmaca_2.png" alt="Her Gün Yeni Bir Ağaç" width="100%" /><br />
+      <img src="showcase/kok_bulmaca_2.png" alt="Her Gün Yeni Bir Ağaç" width="100%" /><br />
       <b>Günün Ağacı</b><br />
       <sub>Herkes için ortak günlük bulmaca ve tamamlama ödülleri</sub>
     </td>
     <td align="center" width="25%">
-      <img src="store_assets/play_store/kok_bulmaca_3.png" alt="Zamana Karşı Yarış" width="100%" /><br />
+      <img src="showcase/kok_bulmaca_3.png" alt="Zamana Karşı Yarış" width="100%" /><br />
       <b>Zamana Karşı Yarış</b><br />
       <sub>60 saniyelik kelime maratonu ve seri süre bonusları</sub>
     </td>
     <td align="center" width="25%">
-      <img src="store_assets/play_store/kok_bulmaca_4.png" alt="Ana Ekran ve Seviye Sistemi" width="100%" /><br />
+      <img src="showcase/kok_bulmaca_4.png" alt="Ana Ekran ve Seviye Sistemi" width="100%" /><br />
       <b>Sonsuz Seviye &amp; Ana Ekran</b><br />
       <sub>3 bölgeli modern arayüz, XP yolu ve 4 sekmeli navigasyon</sub>
     </td>
@@ -52,17 +52,17 @@
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="store_assets/play_store/kok_bulmaca_5.png" alt="Sözlük Koleksiyonu" width="100%" /><br />
+      <img src="showcase/kok_bulmaca_5.png" alt="Sözlük Koleksiyonu" width="100%" /><br />
       <b>Sözlük Koleksiyonu</b><br />
       <sub>15 kategori, arama/filtreler ve tek çubuklu sandık hedefleri</sub>
     </td>
     <td align="center" width="33%">
-      <img src="store_assets/play_store/kok_bulmaca_6.png" alt="Günlük Ödül Sandıkları" width="100%" /><br />
+      <img src="showcase/kok_bulmaca_6.png" alt="Günlük Ödül Sandıkları" width="100%" /><br />
       <b>Animasyonlu Ödül Sandıkları</b><br />
       <sub>4 aşamalı süreli sandıklar ve uçuşan altın/elmas efektleri</sub>
     </td>
     <td align="center" width="33%">
-      <img src="store_assets/play_store/kok_bulmaca_7.png" alt="Güçlü İpuçları ve Mağaza" width="100%" /><br />
+      <img src="showcase/kok_bulmaca_7.png" alt="Güçlü İpuçları ve Mağaza" width="100%" /><br />
       <b>7 Yetenek &amp; Kozmetik Mağaza</b><br />
       <sub>Stratejik jokerler, Elmas paketleri, 10 gökyüzü ve 10 karo teması</sub>
     </td>
